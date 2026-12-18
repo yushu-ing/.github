@@ -1,7 +1,8 @@
-<h2 align="center">你好，我们是「小宇Boi」团队 👋</h2>
+<h2 align="center">你好，我是小宇 👋</h2>
 
 <p align="center">
-  我们在 B 站分享 AI 工具和数码教程，在这里开源自己开发的软件和脚本。
+  一名喜欢折腾 AI、黑科技和效率工具的 B 站 UP 主。<br>
+  这里是我们工作室一起开发的开源项目。
 </p>
 
 <p align="center">
