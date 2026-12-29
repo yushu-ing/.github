@@ -14,7 +14,6 @@
       .subtitle { font-size: min(11px, 16vw); }
     }
   </style>
-  <rect x="-100%" transform="translate(-0.7 0)" y="0.7" width="200%" height="118.6" rx="18"/>
   <circle cx="50%" cy="36" r="30" fill="#2AABEE"/>
   <path d="M-14 37l40-16-13 31-9-12-9 7 3-10z" fill="#fff" transform="translate(50% 0)"/>
   <text class="title" x="50%" y="88">TG</text>
