@@ -10,8 +10,9 @@
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/qr-wechat.png"><img
-    src="./assets/wechat.svg" width="25%" height="120" alt="公众号 · 小宇黑科技，查看二维码"></a><a href="https://space.bilibili.com/82363089"><img
-    src="./assets/bilibili.svg" width="25%" height="120" alt="B 站 · 关注小宇Boi"></a><a href="https://x.com/xiaoyuboi"><img
-    src="./assets/x.svg" width="25%" height="120" alt="X · @xiaoyuboi"></a><a href="./QQ.md"><img
-    src="./assets/qq.svg" width="25%" height="120" alt="QQ · 复制号码或加入频道"></a>
+    src="./assets/wechat.svg" width="20%" height="120" alt="公众号 · 小宇黑科技，查看二维码"></a><a href="https://space.bilibili.com/82363089"><img
+    src="./assets/bilibili.svg" width="20%" height="120" alt="B 站 · 关注小宇Boi"></a><a href="https://x.com/xiaoyuboi"><img
+    src="./assets/x.svg" width="20%" height="120" alt="X · @xiaoyuboi"></a><a href="./QQ.md"><img
+    src="./assets/qq.svg" width="20%" height="120" alt="QQ · 复制号码或加入频道"></a><a href="https://t.me/xiaoyu_tech"><img
+    src="./assets/telegram.svg" width="20%" height="120" alt="TG · @xiaoyu_tech"></a>
 </p>
